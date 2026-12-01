@@ -2,25 +2,29 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>HomeBooth: Passport Photo</title>
+<title>HomeBooth: Passport Photo — private passport photos at home</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#3D2BD1">
-<meta name="description" content="Take a passport photo at home. HomeBooth checks the rules and makes it print-ready.">
+<meta name="description" content="Take your passport or visa photo at home on your iPhone. Your photo never leaves your iPhone. See it free, pay $2.99 per photo only if you like it, and print 4 copies on one 4×6.">
 <meta property="og:site_name" content="HomeBooth">
 <meta property="og:title" content="HomeBooth: Passport Photo">
-<meta property="og:description" content="Take a passport photo at home. HomeBooth checks the rules and makes it print-ready.">
+<meta property="og:description" content="Passport photos without leaving home — and without your photo ever leaving your iPhone. See it free, pay $2.99 per photo only if you like it.">
+<meta property="og:image" content="https://breevo.si/homebooth/img/snap.png">
 <link rel="icon" href="../homebooth/img/icon.png">
 <link rel="apple-touch-icon" href="../homebooth/img/icon.png">
 <link rel="stylesheet" href="../site.css">
 <style>
 /* HomeBooth's own colours (the app's Glass theme: violet → blue). */
 :root { --page:#FFFFFF; --card:#F7F7FD; --sunken:#EEEDF8; --tint:#EFECFF; --ink:#14123F; --ink-2:#3B3960; --muted:#6B6A8A;
-  --accent:#4F35F0; --brand:#5B3CFF; --on-brand:#FFFFFF; --hero-1:#3D2BD1; --hero-2:#5B3CFF; --hero-3:#2F7BFF; --line:#E4E2F3; }
-@media (prefers-color-scheme: dark) { :root { --page:#0B0A1C; --card:#16142E; --sunken:#1E1C3A; --tint:#221E4A; --ink:#F5F5FF;
-  --ink-2:#D6D4F0; --muted:#A3A1C4; --accent:#B3A6FF; --line:#2A2750; } }
+  --accent:#4F35F0; --brand:#5B3CFF; --on-brand:#FFFFFF; --hero-1:#3D2BD1; --hero-2:#5B3CFF; --hero-3:#2F7BFF; --line:#E4E2F3;
+  --ok:#15803D; --shadow:0 1px 2px rgba(20,18,63,.06), 0 8px 24px rgba(20,18,63,.06); color-scheme:light; }
 .top { background: linear-gradient(90deg, #3D2BD1, #5B3CFF 55%, #3F6FE8); }
 .hero::after { background: radial-gradient(circle, rgba(127,231,245,.35), rgba(127,231,245,0) 70%); }
-.steps svg { width: 100%; height: auto; max-width: 420px; display: block; margin: 12px auto; }
+.phone { border-color:#14123F; background:#14123F; box-shadow: 0 2px 4px rgba(20,18,63,.10), 0 24px 48px rgba(61,43,209,.18); }
+.privacy-list { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:8px 10px; margin:14px 0 4px; }
+.privacy-list li { background:var(--tint); color:var(--ink); border-radius:999px; padding:6px 14px; font-weight:600; font-size:15px; }
+.price { font-size:40px; font-weight:800; color:var(--accent); margin:0; line-height:1; }
+.price small { font-size:16px; font-weight:600; color:var(--muted); }
 </style>
 </head>
 <body>
@@ -28,22 +32,98 @@
   <a class="brand" href="../homebooth/"><img src="../homebooth/img/icon.png" alt="">HomeBooth</a>
   <nav><a href="../passportsnap/cut/">How to cut</a><a href="../homebooth/support.html">Support</a><a href="../homebooth/privacy.html">Privacy</a></nav>
 </div></header>
-<main>
-  <section class="hero small"><div>
-    <p class="eyebrow">HomeBooth for iPhone</p>
-    <h1>Passport photos without leaving your couch</h1>
-    
-  </div><img class="mascot" src="../homebooth/img/icon.png" alt="" style="border-radius:22%"></section>
-  <div class="doc">
 
-  <p>Take your photo at home, see the finished passport photo free, and pay only for one you like. HomeBooth checks the
-  photo rules on your iPhone, makes the background white, and gives you a print-ready 4×6 sheet for any photo counter.</p>
-  <div class="grid">
-    <div class="card"><h3>Checks the rules</h3><p>Head size, eyes, lighting, glasses and more — before you print.</p></div>
-    <div class="card"><h3>Private</h3><p>Everything happens on your iPhone. No account, no uploads.</p></div>
-    <div class="card"><h3>Free redo</h3><p>If the office rejects it, your next photo is free.</p></div>
-  </div>
-  <p><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="../passportsnap/cut/">How to cut your photos</a></p>
+<main>
+  <section class="hero big">
+    <div>
+      <p class="wordmark"><img src="../homebooth/img/icon.png" alt="" style="border-radius:22%">HomeBooth</p>
+      <h1>Passport photos without leaving home.</h1>
+      <p>And without your photo ever leaving your iPhone. See your finished passport or visa photo free, and pay $2.99 per photo only if you like it.</p>
+      <div class="actions">
+        <span class="soon"><b>Coming soon</b> <small>on the App Store for iPhone</small></span>
+      </div>
+      <div class="pills"><span>Stays on your iPhone</span><span>No sign-up</span><span>No ads</span><span>No subscription</span></div>
+    </div>
+    <div class="stage">
+      <span class="spark" style="left:4%;top:16%">✦</span><span class="spark" style="right:2%;top:62%;font-size:13px">✦</span>
+      <img class="mascot" src="../homebooth/img/snap.png" alt="Snap, the HomeBooth mascot, holding a camera">
+    </div>
+  </section>
+
+  <div class="doc">
+    <h2 class="section-title">Your photo. Your privacy.</h2>
+    <p class="section-sub">Your face is personal. It should stay that way.</p>
+    <p>A passport photo is one of the most personal pictures you'll ever take: your face, clearly lit, looking straight at the camera. HomeBooth was built so that picture never leaves your hands.</p>
+    <p>Everything HomeBooth does happens right on your iPhone. Apple's on-device technology finds your face, checks the rules and makes the background white. We never see, save or share your photo. Nothing is uploaded to our servers or stored online by HomeBooth — HomeBooth doesn't even have servers for your photos.</p>
+    <ul class="privacy-list"><li>No account</li><li>No sign-up</li><li>No ads</li><li>No tracking</li><li>No personal data collected</li></ul>
+    <p>Apple's App Privacy label for HomeBooth: <strong>Data Not Collected</strong>. Your finished photo is saved only to your own Photos. Read our <a href="privacy.html">privacy policy</a> — it's short.</p>
+
+    <h2 class="section-title">How it works</h2>
+    <p class="section-sub">Four steps, a few minutes, and help at every one.</p>
+    <div class="screens">
+      <figure><div class="phone"><img src="img/screen-camera.jpg" alt="HomeBooth camera with a green edge showing the photo is ready to take" loading="lazy"></div>
+        <figcaption>1. Take your photo<span>Stand in front of a plain wall. HomeBooth guides you live with distance, framing, lighting and phone alignment. The screen edge turns green when everything is right.</span></figcaption></figure>
+      <figure><div class="phone"><img src="img/screen-check.jpg" alt="HomeBooth showing a photo that passed all 19 photo checks" loading="lazy"></div>
+        <figcaption>2. Know what to fix<span>Your photo is checked against the published rules for your document: head size, eye position, lighting, shadows, glasses and expression. If something needs fixing, you're told exactly what to change, in plain words.</span></figcaption></figure>
+      <figure><div class="phone"><img src="img/screen-print.jpg" alt="HomeBooth print screen with a 4×6 sheet of four photos" loading="lazy"></div>
+        <figcaption>3–4. Preview free, then save and print<span>See your finished photo before paying. Retake it if you're not happy. Buy it for $2.99 and save the digital photo and the 4×6 print sheet to your iPhone.</span></figcaption></figure>
+    </div>
+
+    <h2 class="section-title">See it free. Pay only if you like it.</h2>
+    <p class="price">$2.99 <small>per photo · no subscription · no recurring charges</small></p>
+    <p>See your finished passport or visa photo before spending a cent — the real finished photo, not just your camera shot, with a preview watermark until you buy. Happy with it? Pay $2.99 for that photo. No subscription, no trial that turns into a paid plan.</p>
+    <p>Pharmacy passport photos often cost $15 or more. Each HomeBooth purchase includes:</p>
+    <ul><li>Your digital photo — for online applications</li><li>A ready-to-print 4×6 sheet with four photos</li><li>Cut lines for easy trimming</li></ul>
+    <p>Print the whole sheet as one standard 4×6 photo at Walgreens, CVS, Walmart or any photo counter (usually under $1, paid to the store), or at home. Then <a href="../passportsnap/cut/">cut it out</a> in three cuts.</p>
+
+    <h2 class="section-title">Why people choose HomeBooth</h2>
+    <div class="grid">
+      <div class="card"><h3>Private by design</h3><p>Your photo stays on your iPhone from start to finish — not on our servers, not on anyone's.</p></div>
+      <div class="card"><h3>Free redo for 6 months</h3><p>If the passport or visa office rejects your photo, your next photo for the same document is free. Or ask Apple for a refund.</p></div>
+      <div class="card"><h3>Plain-word help</h3><p>No guesswork. One clear fix — "Step back a little", "Look straight at the camera" — and a quick retake.</p></div>
+      <div class="card"><h3>For the whole family</h3><p>Adults, children and babies, with each office's own rules for kids. No need to take everyone to a photo counter.</p></div>
+      <div class="card"><h3>Any plain wall</h3><p>For US, Indian and Schengen photos, HomeBooth makes the background white, so you don't need a white wall.</p></div>
+      <div class="card"><h3>At your own pace</h3><p>No line, no store hours, no stranger behind the camera. Retake as many times as you like before you pay.</p></div>
+    </div>
+
+    <h2 class="section-title">Supported passports and visas</h2>
+    <ul>
+      <li><strong>US passport</strong> — 2×2 inches</li>
+      <li><strong>Indian passport</strong> — 2×2 inches, plus the 630×810 pixel Passport Seva upload file</li>
+      <li><strong>Schengen visa</strong> — 35×45 mm</li>
+      <li><strong>UK passport</strong> — unedited digital photo for online applications</li>
+      <li><strong>Canada visa</strong> — 35×45 mm, unedited</li>
+    </ul>
+    <p>For US passports, Indian passports and Schengen visas, HomeBooth makes the background white, so any plain wall works. UK passport and Canada visa photos are never edited — use a plain, light-coloured wall.</p>
+
+    <h2 class="section-title">Tips for a photo that passes</h2>
+    <ul>
+      <li>Face a window or a lamp. Nothing bright behind you.</li>
+      <li>Hold the phone at eye level, about an arm's length away — or ask someone to take it.</li>
+      <li>Neutral face, mouth closed, both eyes open, glasses off, no hat.</li>
+      <li>Hair away from your eyes and face. Wear a top that isn't white.</li>
+    </ul>
+
+    <h2 class="section-title">Questions</h2>
+    <details><summary>Is my photo uploaded anywhere?</summary>
+      <p>No. HomeBooth takes, checks and finishes your photo on your iPhone. We never see, save or share it, and nothing is stored online. Purchases go through Apple; HomeBooth never sees your name or payment details.</p></details>
+    <details><summary>Will the passport office accept my photo?</summary>
+      <p>HomeBooth checks every rule it can measure for your document, and tells you exactly what to fix. The passport or visa office always makes the final decision — and if it rejects your photo, your next one for the same document is free for 6 months.</p></details>
+    <details><summary>How much does it cost?</summary>
+      <p>Taking photos and seeing the finished result is free. You pay $2.99 for each photo you buy. There's no subscription and no recurring charge. Printing the 4×6 sheet at a photo counter is paid to the store, usually under $1.</p></details>
+    <details><summary>Do I need a white wall?</summary>
+      <p>Not for US, Indian or Schengen photos — any plain wall works, and HomeBooth makes the background white. UK and Canada photos can't be edited, so use a plain, light-coloured wall.</p></details>
+    <details><summary>Can I take my baby's or child's photo?</summary>
+      <p>Yes. Choose "Baby under 1" and HomeBooth uses each office's rules for babies and children. A baby can lie on a plain white sheet, photographed from above.</p></details>
+    <details><summary>How do I print it?</summary>
+      <p>Order one standard 4×6 print of the sheet at Walgreens, CVS, Walmart or any photo counter, or print at home. Print at 100% size with no borders. The sheet has a 1-inch bar so you can check the size, and <a href="../passportsnap/cut/">cut lines</a> for four photos.</p></details>
+    <details><summary>Which devices does it work on?</summary>
+      <p>HomeBooth is made for iPhone.</p></details>
+    <details><summary>Need more help?</summary>
+      <p>Visit <a href="support.html">support</a> or email <a href="mailto:support@breevo.si">support@breevo.si</a>.</p></details>
+
+    <p style="margin-top:28px">Private by design. Free to preview. Fairly priced. That's HomeBooth.</p>
+    <p><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="../passportsnap/cut/">How to cut your photos</a></p>
   </div>
 </main>
 <footer class="site"><div class="in">
